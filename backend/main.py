@@ -224,4 +224,4 @@ def predict(request: InflationPredictionRequest):
         "is_mock_model": False
     }
 
-app.mount("/ui", StaticFiles(directory="../frontend", html=True), name="frontend")
+app.mount("/ui", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "..", "frontend"), html=True), name="frontend")

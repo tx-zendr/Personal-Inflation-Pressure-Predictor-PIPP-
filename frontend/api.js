@@ -1,4 +1,4 @@
-const BACKEND_URL = "https://personal-inflation-pressure-predictor.onrender.com";
+const BACKEND_URL = window.location.protocol === "file:" ? "http://127.0.0.1:8000" : window.location.origin;
 
 class InflationAPI {
     /**
